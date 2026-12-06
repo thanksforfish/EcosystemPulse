@@ -2,7 +2,7 @@
   "packages": {
     "black": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -563,6 +563,14 @@
           "modified": "2026-10-10T04:13:38.808236Z",
           "total_versions": 75,
           "version": "26.10.1"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 14,
+          "modified": "2026-10-10T04:13:38.808236Z",
+          "total_versions": 75,
+          "version": "26.10.1"
         }
       ],
       "state_history": [
@@ -705,7 +713,7 @@
     },
     "celery": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -1266,6 +1274,14 @@
           "modified": "2026-11-05T15:14:17.649322Z",
           "total_versions": 228,
           "version": "5.7.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-11-05T15:14:17.649322Z",
+          "total_versions": 228,
+          "version": "5.7.0"
         }
       ],
       "state_history": [
@@ -1441,7 +1457,7 @@
     },
     "django": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -2002,6 +2018,14 @@
           "modified": "2026-12-02T12:55:05.219701Z",
           "total_versions": 451,
           "version": "6.1.4"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 5,
+          "modified": "2026-12-02T12:55:05.219701Z",
+          "total_versions": 451,
+          "version": "6.1.4"
         }
       ],
       "state_history": [
@@ -2163,7 +2187,7 @@
     },
     "fastapi": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -2720,6 +2744,14 @@
         {
           "collected_at": "2026-12-04T03:09:21.174976+00:00",
           "date": "2026-12-04",
+          "dependency_count": 20,
+          "modified": "2026-12-03T13:11:38.202999Z",
+          "total_versions": 372,
+          "version": "0.165.1"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
           "dependency_count": 20,
           "modified": "2026-12-03T13:11:38.202999Z",
           "total_versions": 372,
@@ -4408,7 +4440,7 @@
     },
     "flask": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -4969,6 +5001,14 @@
           "modified": "2026-02-19T05:00:56.027585Z",
           "total_versions": 64,
           "version": "3.1.3"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 9,
+          "modified": "2026-02-19T05:00:56.027585Z",
+          "total_versions": 64,
+          "version": "3.1.3"
         }
       ],
       "state_history": [
@@ -5013,7 +5053,7 @@
     },
     "gunicorn": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -5574,6 +5614,14 @@
           "modified": "2026-11-12T22:41:09.798242Z",
           "total_versions": 102,
           "version": "27.0.1"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 16,
+          "modified": "2026-11-12T22:41:09.798242Z",
+          "total_versions": 102,
+          "version": "27.0.1"
         }
       ],
       "state_history": [
@@ -5740,7 +5788,7 @@
     },
     "httpx": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -6301,6 +6349,14 @@
           "modified": "2026-11-26T15:58:35.703131Z",
           "total_versions": 78,
           "version": "0.29.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 12,
+          "modified": "2026-11-26T15:58:35.703131Z",
+          "total_versions": 78,
+          "version": "0.29.0"
         }
       ],
       "state_history": [
@@ -6396,7 +6452,7 @@
     },
     "huey": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -6957,6 +7013,14 @@
           "modified": "2026-11-01T17:59:19.956869Z",
           "total_versions": 92,
           "version": "3.5.4"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 5,
+          "modified": "2026-11-01T17:59:19.956869Z",
+          "total_versions": 92,
+          "version": "3.5.4"
         }
       ],
       "state_history": [
@@ -7042,7 +7106,7 @@
     },
     "langchain": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -7602,6 +7666,14 @@
           "dependency_count": 20,
           "modified": "2026-11-18T22:30:28.626990Z",
           "total_versions": 530,
+          "version": "1.5.2"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-12-04T21:42:54.339117Z",
+          "total_versions": 531,
           "version": "1.5.2"
         }
       ],
@@ -8208,7 +8280,7 @@
     },
     "litestar": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -8769,6 +8841,14 @@
           "modified": "2026-10-18T19:13:39.897023Z",
           "total_versions": 66,
           "version": "2.25.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-10-18T19:13:39.897023Z",
+          "total_versions": 66,
+          "version": "2.25.0"
         }
       ],
       "state_history": [
@@ -8989,7 +9069,7 @@
     },
     "marshmallow": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -9550,6 +9630,14 @@
           "modified": "2026-11-04T00:09:22.005570Z",
           "total_versions": 202,
           "version": "4.4.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 0,
+          "modified": "2026-11-04T00:09:22.005570Z",
+          "total_versions": 202,
+          "version": "4.4.0"
         }
       ],
       "state_history": [
@@ -9608,7 +9696,7 @@
     },
     "mypy": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -10169,6 +10257,14 @@
           "modified": "2026-10-28T19:21:04.779148Z",
           "total_versions": 143,
           "version": "2.4.1"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 12,
+          "modified": "2026-10-28T19:21:04.779148Z",
+          "total_versions": 143,
+          "version": "2.4.1"
         }
       ],
       "state_history": [
@@ -10299,7 +10395,7 @@
     },
     "numpy": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -10860,6 +10956,14 @@
           "modified": "2026-11-15T21:30:10.113098Z",
           "total_versions": 153,
           "version": "2.5.5"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 0,
+          "modified": "2026-11-15T21:30:10.113098Z",
+          "total_versions": 153,
+          "version": "2.5.5"
         }
       ],
       "state_history": [
@@ -10972,7 +11076,7 @@
     },
     "openai": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -11533,6 +11637,14 @@
           "modified": "2026-12-03T05:41:32.002723Z",
           "total_versions": 485,
           "version": "3.63.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 17,
+          "modified": "2026-12-05T04:19:49.264228Z",
+          "total_versions": 487,
+          "version": "3.65.0"
         }
       ],
       "state_history": [
@@ -13205,12 +13317,60 @@
           },
           "state_hash": "9d61755eac74aa58c7e995ff0953920c38b2c223fba1b417b5ca1dc33d6701c2",
           "version": "3.63.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_declarations": {
+            "requires_dist": [
+              "anyio<5,>=4.10.0",
+              "httpx2<3,>=2.12.0",
+              "jiter<1,>=0.16.0",
+              "pydantic!=2.0.*,!=2.1.*,!=2.2.*,!=2.3.*,<3,>=1.10.13",
+              "sniffio",
+              "typing-extensions<5,>=4.14",
+              "aiohttp>=3.14.4; extra == \"aiohttp\"",
+              "multidict>=6.9.1; extra == \"aiohttp\"",
+              "yarl>=1.25.1; extra == \"aiohttp\"",
+              "botocore<2,>=1.40.0; extra == \"bedrock\"",
+              "urllib3<3,>=2.7.0; extra == \"bedrock\"",
+              "numpy>=1; extra == \"datalib\"",
+              "pandas>=1.2.3; extra == \"datalib\"",
+              "websockets<18,>=13; extra == \"realtime\"",
+              "google-auth[requests]<3,>=2.36; extra == \"vertex\"",
+              "numpy>=2.0.2; extra == \"voice-helpers\"",
+              "sounddevice>=0.5.1; extra == \"voice-helpers\""
+            ]
+          },
+          "mutable_metadata": {
+            "classifiers": [
+              "Intended Audience :: Developers",
+              "License :: OSI Approved :: Apache Software License",
+              "Operating System :: MacOS",
+              "Operating System :: Microsoft :: Windows",
+              "Operating System :: OS Independent",
+              "Operating System :: POSIX",
+              "Operating System :: POSIX :: Linux",
+              "Programming Language :: Python :: 3.10",
+              "Programming Language :: Python :: 3.11",
+              "Programming Language :: Python :: 3.12",
+              "Programming Language :: Python :: 3.13",
+              "Programming Language :: Python :: 3.14",
+              "Topic :: Software Development :: Libraries :: Python Modules",
+              "Typing :: Typed"
+            ],
+            "latest_yanked": false,
+            "latest_yanked_reasons": [],
+            "requires_python": ">=3.10"
+          },
+          "state_hash": "2d2cb46c877f3d981066bf97bf275bd5ffab8cde57d31c928da1850827ba0641",
+          "version": "3.65.0"
         }
       ]
     },
     "opencv-python": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -13771,6 +13931,14 @@
           "modified": "2026-11-17T14:37:01.093395Z",
           "total_versions": 64,
           "version": "5.1.0.95"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 2,
+          "modified": "2026-11-17T14:37:01.093395Z",
+          "total_versions": 64,
+          "version": "5.1.0.95"
         }
       ],
       "state_history": [
@@ -13856,7 +14024,7 @@
     },
     "pandas": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -14417,6 +14585,14 @@
           "modified": "2026-11-30T17:12:33.275630Z",
           "total_versions": 122,
           "version": "3.1.2"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-11-30T17:12:33.275630Z",
+          "total_versions": 122,
+          "version": "3.1.2"
         }
       ],
       "state_history": [
@@ -14926,7 +15102,7 @@
     },
     "peewee": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -15487,6 +15663,14 @@
           "modified": "2026-10-07T11:49:34.153299Z",
           "total_versions": 223,
           "version": "4.5.3"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 10,
+          "modified": "2026-10-07T11:49:34.153299Z",
+          "total_versions": 223,
+          "version": "4.5.3"
         }
       ],
       "state_history": [
@@ -15602,7 +15786,7 @@
     },
     "pillow": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -16163,6 +16347,14 @@
           "modified": "2026-10-16T22:15:24.672561Z",
           "total_versions": 108,
           "version": "13.0.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-10-16T22:15:24.672561Z",
+          "total_versions": 108,
+          "version": "13.0.0"
         }
       ],
       "state_history": [
@@ -16285,7 +16477,7 @@
     },
     "polars": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -16846,6 +17038,14 @@
           "modified": "2026-11-24T18:15:56.740158Z",
           "total_versions": 435,
           "version": "2.2.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-11-24T18:15:56.740158Z",
+          "total_versions": 435,
+          "version": "2.2.0"
         }
       ],
       "state_history": [
@@ -17112,7 +17312,7 @@
     },
     "pydantic": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -17673,6 +17873,14 @@
           "modified": "2026-11-19T12:57:37.688752Z",
           "total_versions": 212,
           "version": "2.14.4"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 6,
+          "modified": "2026-11-19T12:57:37.688752Z",
+          "total_versions": 212,
+          "version": "2.14.4"
         }
       ],
       "state_history": [
@@ -17934,7 +18142,7 @@
     },
     "pyright": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -18495,6 +18703,14 @@
           "modified": "2026-09-10T12:26:51.427844Z",
           "total_versions": 209,
           "version": "1.1.414"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 6,
+          "modified": "2026-09-10T12:26:51.427844Z",
+          "total_versions": 209,
+          "version": "1.1.414"
         }
       ],
       "state_history": [
@@ -18535,7 +18751,7 @@
     },
     "pytest": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -19096,6 +19312,14 @@
           "modified": "2026-10-27T21:30:19.131148Z",
           "total_versions": 193,
           "version": "9.2.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-10-27T21:30:19.131148Z",
+          "total_versions": 193,
+          "version": "9.2.0"
         }
       ],
       "state_history": [
@@ -19203,7 +19427,7 @@
     },
     "redis": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -19764,6 +19988,14 @@
           "modified": "2026-11-26T19:13:49.316632Z",
           "total_versions": 172,
           "version": "8.2.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 11,
+          "modified": "2026-12-04T16:37:24.950944Z",
+          "total_versions": 173,
+          "version": "8.2.0"
         }
       ],
       "state_history": [
@@ -19857,7 +20089,7 @@
     },
     "requests": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -20418,6 +20650,14 @@
           "modified": "2026-05-14T19:25:26.443000Z",
           "total_versions": 163,
           "version": "2.34.2"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 6,
+          "modified": "2026-05-14T19:25:26.443000Z",
+          "total_versions": 163,
+          "version": "2.34.2"
         }
       ],
       "state_history": [
@@ -20468,7 +20708,7 @@
     },
     "ruff": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -21029,6 +21269,14 @@
           "modified": "2026-11-19T15:55:52.414980Z",
           "total_versions": 433,
           "version": "0.17.6"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 0,
+          "modified": "2026-11-19T15:55:52.414980Z",
+          "total_versions": 433,
+          "version": "0.17.6"
         }
       ],
       "state_history": [
@@ -21373,7 +21621,7 @@
     },
     "scikit-learn": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -21934,6 +22182,14 @@
           "modified": "2026-12-01T12:56:49.100982Z",
           "total_versions": 77,
           "version": "1.9.1"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 5,
+          "modified": "2026-12-01T12:56:49.100982Z",
+          "total_versions": 77,
+          "version": "1.9.1"
         }
       ],
       "state_history": [
@@ -21980,7 +22236,7 @@
     },
     "sqlalchemy": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -22541,6 +22797,14 @@
           "modified": "2026-11-16T21:01:00.284274Z",
           "total_versions": 344,
           "version": "2.1.9"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-12-04T21:41:31.408707Z",
+          "total_versions": 346,
+          "version": "2.1.10"
         }
       ],
       "state_history": [
@@ -23187,12 +23451,75 @@
           },
           "state_hash": "2739d18d34a1ba8d35277bbf487e1718f0f8fefa50dc0c131ec21dc1450a9ae8",
           "version": "2.1.9"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_declarations": {
+            "requires_dist": [
+              "typing-extensions>=4.6.0",
+              "greenlet>=1; extra == \"asyncio\"",
+              "mypy>=2.4; extra == \"mypy\"",
+              "types-greenlet>=2; extra == \"mypy\"",
+              "pyodbc; extra == \"mssql\"",
+              "pymssql; extra == \"mssql-pymssql\"",
+              "pyodbc; extra == \"mssql-pyodbc\"",
+              "mssql-python>=1.9.0; extra == \"mssql-python\"",
+              "mysqlclient>=1.4.0; extra == \"mysql\"",
+              "mysql-connector-python; extra == \"mysql-connector\"",
+              "mariadb!=1.1.10,!=1.1.2,!=1.1.5,>=1.0.1; extra == \"mariadb-connector\"",
+              "oracledb>=2.0.1; extra == \"oracle\"",
+              "cx_oracle>=8; extra == \"oracle-cxoracle\"",
+              "oracledb>=2.0.1; extra == \"oracle-oracledb\"",
+              "psycopg!=3.1.15,>=3.0.7; extra == \"postgresql\"",
+              "pg8000>=1.29.3; extra == \"postgresql-pg8000\"",
+              "sqlalchemy[asyncio]; extra == \"postgresql-asyncpg\"",
+              "asyncpg; extra == \"postgresql-asyncpg\"",
+              "psycopg2-binary; extra == \"postgresql-psycopg2binary\"",
+              "psycopg2cffi; extra == \"postgresql-psycopg2cffi\"",
+              "psycopg!=3.1.15,>=3.0.7; extra == \"postgresql-psycopg\"",
+              "psycopg[binary]!=3.1.15,>=3.0.7; extra == \"postgresql-psycopgbinary\"",
+              "pymysql; extra == \"pymysql\"",
+              "cymysql; extra == \"cymysql\"",
+              "sqlalchemy[asyncio]; extra == \"aiomysql\"",
+              "aiomysql; extra == \"aiomysql\"",
+              "sqlalchemy[asyncio]; extra == \"aioodbc\"",
+              "aioodbc; extra == \"aioodbc\"",
+              "sqlalchemy[asyncio]; extra == \"asyncmy\"",
+              "asyncmy>=0.2.12; extra == \"asyncmy\"",
+              "sqlalchemy[asyncio]; extra == \"aiosqlite\"",
+              "aiosqlite; extra == \"aiosqlite\"",
+              "sqlcipher3_binary; extra == \"sqlcipher\""
+            ]
+          },
+          "mutable_metadata": {
+            "classifiers": [
+              "Development Status :: 5 - Production/Stable",
+              "Intended Audience :: Developers",
+              "Operating System :: OS Independent",
+              "Programming Language :: Python",
+              "Programming Language :: Python :: 3",
+              "Programming Language :: Python :: 3.11",
+              "Programming Language :: Python :: 3.12",
+              "Programming Language :: Python :: 3.13",
+              "Programming Language :: Python :: 3.14",
+              "Programming Language :: Python :: 3.15",
+              "Programming Language :: Python :: Implementation :: CPython",
+              "Programming Language :: Python :: Implementation :: PyPy",
+              "Topic :: Database :: Front-Ends"
+            ],
+            "latest_yanked": false,
+            "latest_yanked_reasons": [],
+            "requires_python": ">=3.11"
+          },
+          "state_hash": "2737aac684a4e85ca484eb58881944c3313e24da565708b07c5a7d2a385c6f6e",
+          "version": "2.1.10"
         }
       ]
     },
     "tensorflow": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -23753,6 +24080,14 @@
           "modified": "2026-11-30T17:40:57.151630Z",
           "total_versions": 141,
           "version": "2.22.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 20,
+          "modified": "2026-11-30T17:40:57.151630Z",
+          "total_versions": 141,
+          "version": "2.22.0"
         }
       ],
       "state_history": [
@@ -23900,7 +24235,7 @@
     },
     "torch": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -24461,6 +24796,14 @@
           "modified": "2026-10-28T15:16:25.498612Z",
           "total_versions": 52,
           "version": "2.15.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 17,
+          "modified": "2026-10-28T15:16:25.498612Z",
+          "total_versions": 52,
+          "version": "2.15.0"
         }
       ],
       "state_history": [
@@ -24621,7 +24964,7 @@
     },
     "transformers": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -25178,6 +25521,14 @@
         {
           "collected_at": "2026-12-04T03:09:21.174976+00:00",
           "date": "2026-12-04",
+          "dependency_count": 20,
+          "modified": "2026-12-04T02:08:47.734259Z",
+          "total_versions": 258,
+          "version": "5.26.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
           "dependency_count": 20,
           "modified": "2026-12-04T02:08:47.734259Z",
           "total_versions": 258,
@@ -29320,7 +29671,7 @@
     },
     "uvicorn": {
       "first_seen": "2026-09-16T19:23:19.642631+00:00",
-      "last_seen": "2026-12-04T03:09:21.174976+00:00",
+      "last_seen": "2026-12-05T10:40:20.091464+00:00",
       "snapshots": [
         {
           "collected_at": "2026-09-16T21:52:49.281490+00:00",
@@ -29881,6 +30232,14 @@
           "modified": "2026-11-28T13:03:49.635032Z",
           "total_versions": 205,
           "version": "0.55.0"
+        },
+        {
+          "collected_at": "2026-12-05T10:40:20.091464+00:00",
+          "date": "2026-12-05",
+          "dependency_count": 8,
+          "modified": "2026-11-28T13:03:49.635032Z",
+          "total_versions": 205,
+          "version": "0.55.0"
         }
       ],
       "state_history": [
@@ -30005,5 +30364,5 @@
   },
   "registry": "pypi",
   "schema_version": 1,
-  "updated_at": "2026-12-04T03:09:21.174976+00:00"
+  "updated_at": "2026-12-05T10:40:20.091464+00:00"
 }
