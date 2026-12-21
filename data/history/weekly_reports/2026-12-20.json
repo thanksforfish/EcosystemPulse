@@ -1,0 +1,257 @@
+{
+  "created_utc": "2026-12-21T08:51:28.408583+00:00",
+  "end": "2026-12-20",
+  "events": [
+    {
+      "category": "compatibility",
+      "detail": "Recorded engines: {\"node\": \">=18.0.0\", \"npm\": \">=8.0.0\"} → {\"node\": \">=22.22.0\", \"npm\": \">=10.9.3\"}.",
+      "headline": "Runtime engine requirement changed",
+      "observed": "2026-12-17",
+      "package": "rollup",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Optional: 0 added, 0 removed, 26 updated. Examples: @rollup/rollup-android-arm-eabi: 5.0.4 → 5.1.0; @rollup/rollup-android-arm64: 5.0.4 → 5.1.0",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-20",
+      "package": "rollup",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Runtime: 0 added, 1 removed, 0 updated. Examples: removed clsx",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-20",
+      "package": "svelte",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Runtime: 0 added, 0 removed, 10 updated. Examples: @prisma/cli-engine: 0.10.4 → 0.12.2; @prisma/composer: 0.43.0 → 0.45.0",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-18",
+      "package": "prisma",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Runtime: 1 added, 0 removed, 20 updated. Examples: added @typescript/typescript-android-arm64; @typescript/typescript-aix-ppc64: 7.0.2 → 7.1.2; @typescript/typescript-darwin-arm64: 7.0.2 → 7.1.2 Optional: 1 added, 0 removed, 20 updated. Examples: added @typescript/typescript-android-arm64; @typescript/typescript-aix-ppc64: 7.0.2 → 7.1.2; @typescript/typescript-darwin-arm64: 7.0.2 → 7.1.2",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-18",
+      "package": "typescript",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Runtime: 0 added, 0 removed, 5 updated. Examples: @vue/compiler-dom: 3.5.47 → 3.5.48; @vue/compiler-sfc: 3.5.47 → 3.5.48",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-18",
+      "package": "vue",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Runtime: 0 added, 0 removed, 5 updated. Examples: enhanced-resolve: ^5.27.0 → ^5.27.2; minimizer-webpack-plugin: ^5.14.0 → ^5.16.1",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-18",
+      "package": "webpack",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "8 added and 6 removed requirement declarations. added cuda-toolkit[cudart,cufft,cufile,cupti,cusparse,nvjitlink,nvrtc,…; added nvidia-cublas==13.4.3.11; platform_system == \"Linux\"; removed cuda-toolkit[cublas,cudart,cufft,cufile,cupti,cusolver,cusparse,…; removed nvidia-cudnn-cu13==9.26.0.51; platform_system == \"Linux\"",
+      "headline": "PyPI requirements changed",
+      "observed": "2026-12-18",
+      "package": "torch",
+      "registry": "pypi"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Runtime: 0 added, 0 removed, 1 updated. Examples: @next/env: 16.5.2 → 16.5.3 Optional: 0 added, 0 removed, 8 updated. Examples: @next/swc-darwin-arm64: 16.5.2 → 16.5.3; @next/swc-darwin-x64: 16.5.2 → 16.5.3",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-17",
+      "package": "next",
+      "registry": "npm"
+    },
+    {
+      "category": "dependencies",
+      "detail": "4 added and 4 removed requirement declarations. added ast-serialize<1.0.0,>=0.13.1; added librt>=0.17.0; platform_python_implementation != \"PyPy\"; removed ast-serialize<1.0.0,>=0.12.1; removed librt>=0.16.0; platform_python_implementation != \"PyPy\"",
+      "headline": "PyPI requirements changed",
+      "observed": "2026-12-17",
+      "package": "mypy",
+      "registry": "pypi"
+    },
+    {
+      "category": "dependencies",
+      "detail": "Runtime: 0 added, 0 removed, 1 updated. Examples: rolldown: ~1.4.0 → ~1.5.0",
+      "headline": "npm dependency requirements changed",
+      "observed": "2026-12-15",
+      "package": "vite",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 5.0.4 → 5.1.0.",
+      "headline": "Version change observed",
+      "observed": "2026-12-20",
+      "package": "rollup",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 5.61.1 → 5.62.0.",
+      "headline": "Version change observed",
+      "observed": "2026-12-20",
+      "package": "svelte",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 5.114.0 → 5.114.1.",
+      "headline": "Version change observed",
+      "observed": "2026-12-19",
+      "package": "webpack",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 3.73.0 → 3.74.1.",
+      "headline": "Version change observed",
+      "observed": "2026-12-19",
+      "package": "openai",
+      "registry": "pypi"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 8.0.0-rc.43 → 8.0.0-rc.45.",
+      "headline": "Version change observed",
+      "observed": "2026-12-18",
+      "package": "prisma",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 7.0.2 → 7.1.2.",
+      "headline": "Version change observed",
+      "observed": "2026-12-18",
+      "package": "typescript",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 3.5.47 → 3.5.48.",
+      "headline": "Version change observed",
+      "observed": "2026-12-18",
+      "package": "vue",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 0.168.1 → 0.168.3.",
+      "headline": "Version change observed",
+      "observed": "2026-12-18",
+      "package": "fastapi",
+      "registry": "pypi"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 0.17.7 → 0.17.8.",
+      "headline": "Version change observed",
+      "observed": "2026-12-18",
+      "package": "ruff",
+      "registry": "pypi"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 2.15.0 → 2.16.0.",
+      "headline": "Version change observed",
+      "observed": "2026-12-18",
+      "package": "torch",
+      "registry": "pypi"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 16.5.2 → 16.5.3.",
+      "headline": "Version change observed",
+      "observed": "2026-12-17",
+      "package": "next",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 2.4.1 → 2.5.0.",
+      "headline": "Version change observed",
+      "observed": "2026-12-17",
+      "package": "mypy",
+      "registry": "pypi"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 0.57.0 → 0.58.0.",
+      "headline": "Version change observed",
+      "observed": "2026-12-16",
+      "package": "uvicorn",
+      "registry": "pypi"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 5.12.9 → 5.12.10.",
+      "headline": "Version change observed",
+      "observed": "2026-12-15",
+      "package": "fastify",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 9.13.5 → 9.13.6.",
+      "headline": "Version change observed",
+      "observed": "2026-12-15",
+      "package": "mongoose",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 8.4.3 → 8.4.4.",
+      "headline": "Version change observed",
+      "observed": "2026-12-15",
+      "package": "vite",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 1.6.0 → 1.7.0.",
+      "headline": "Version change observed",
+      "observed": "2026-12-15",
+      "package": "langchain",
+      "registry": "pypi"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 5.0.2 → 5.0.3.",
+      "headline": "Version change observed",
+      "observed": "2026-12-14",
+      "package": "hono",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 3.10.2 → 3.10.3.",
+      "headline": "Version change observed",
+      "observed": "2026-12-14",
+      "package": "prettier",
+      "registry": "npm"
+    },
+    {
+      "category": "releases",
+      "detail": "Latest registry version: 8.2.0 → 8.2.1.",
+      "headline": "Version change observed",
+      "observed": "2026-12-14",
+      "package": "redis",
+      "registry": "pypi"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Observed changes across 33 npm and 31 PyPI packages, not the full registries.",
+  "start": "2026-12-14"
+}
